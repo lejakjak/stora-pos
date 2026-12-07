@@ -26,26 +26,19 @@ Pastikan ekstensi PHP berikut aktif:
 
 ## 3. Instalasi
 
-1. Ekstrak folder `stora-pos` ke `C:\xampp\htdocs\`.
+1. Taruh folder aplikasi `stora-pos` di dalam `C:\xampp\htdocs\`, langsung atau di dalam folder repositori.
 2. Buka XAMPP Control Panel.
 3. Jalankan Apache dan MySQL.
 4. Buka `http://localhost/phpmyadmin`.
-5. Buat database bernama `stora_pos`, atau import langsung file `database.sql` yang sudah berisi perintah CREATE DATABASE.
-6. Sesuaikan konfigurasi database di `config.php` jika diperlukan.
-7. Buka aplikasi melalui:
+5. Untuk instalasi baru, impor `database.sql` di phpMyAdmin. File ini sudah membuat database `stora_pos` dan mengisi data awal. Untuk instalasi yang sudah punya data, gunakan database existing.
+6. Sesuaikan koneksi di `config.php` jika diperlukan.
+7. Buka aplikasi lewat Apache. Jika folder langsung di `htdocs`, gunakan `http://localhost/stora-pos/`. Jika repositori ada di `htdocs\storan`, gunakan `http://localhost/storan/stora-pos/`.
 
-   `http://localhost/storan/stora-pos/`
+Browser memuat ES Modules langsung dari Apache. Node.js hanya dipakai untuk pemeriksaan sintaks saat pengembangan.
 
 ## 4. Konfigurasi Database
 
-Pengaturan default XAMPP:
-
-- Host: `127.0.0.1`
-- Database: `stora_pos`
-- Username: `root`
-- Password: kosong
-
-Jika konfigurasi MySQL berbeda, ubah nilai host, database, username, dan password di `config.php`.
+Nama database aplikasi adalah `stora_pos`. Gunakan pengaturan koneksi dari instalasi MySQL/MariaDB lokalmu di `config.php`.
 
 ## 5. Fitur Aplikasi
 
@@ -67,16 +60,24 @@ Jika konfigurasi MySQL berbeda, ubah nilai host, database, username, dan passwor
 ```text
 stora-pos/
 ├── assets/
+│   ├── css/          # main.css dan stylesheet modular
+│   ├── js/           # app.js, core, komponen, dan modul halaman
 │   ├── images/
-│   ├── products/
-│   ├── app.js
-│   └── style.css
+│   └── products/
+├── backend/          # Controller, repository, dan helper API
+├── components/       # Head, navigasi, modal, popup, dan toast
+├── pages/            # Tujuh halaman aplikasi
+├── docs/
 ├── api.php
 ├── config.php
 ├── database.sql
 ├── index.php
 └── README.md
 ```
+
+- [Arsitektur dan alur aplikasi](docs/architecture.md)
+- [Kontrak API](docs/api.md)
+- [Pemetaan refactoring dan hasil pengujian](docs/refactoring.md)
 
 ## 7. Catatan
 

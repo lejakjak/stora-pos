@@ -1,0 +1,100 @@
+/* 14. PRODUCT TABLE */
+.table-product {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.product-thumb {
+    width: 36px;
+    height: 36px;
+    border-radius: 7px;
+    background: var(--gold-soft);
+    color: var(--gold-dark);
+    display: grid;
+    place-items: center;
+    font-weight: 700;
+    font-size: 12px;
+    flex: none;
+}
+
+.table-product strong {
+    display: block;
+}
+
+.table-product small {
+    display: block;
+    color: #9A9085;
+    margin-top: 3px;
+    font-size: 10px;
+}
+
+.action-btn {
+    border: 0;
+    background: none;
+    color: var(--gold-dark);
+    font-size: 11px;
+    font-weight: 600;
+    margin-right: 8px;
+}
+
+.action-btn:hover {
+    text-decoration: underline;
+}
+
+.action-delete {
+    color: var(--red);
+}
+
+/* 15. TOOLBAR & SEARCH */
+.toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.search-box {
+    height: 42px;
+    background: #FFFDFB;
+    border: 1px solid var(--line);
+    border-radius: 7px;
+    display: flex;
+    align-items: center;
+    padding: 0 12px;
+    gap: 9px;
+    flex: 1;
+    max-width: 450px;
+    color: #9A9085;
+}
+
+.search-box input {
+    border: 0;
+    outline: 0;
+    flex: 1;
+    min-width: 0;
+    color: var(--ink);
+    background: transparent;
+    font-size: 12px;
+}
+
+.search-box input::placeholder {
+    color: #A79C90;
+}
+
+.toolbar select,
+.cart-summary select {
+    height: 42px;
+    border: 1px solid var(--line);
+    border-radius: 7px;
+    background: #FFFDFB;
+    color: #6F6256;
+    padding: 0 11px;
+    font-size: 12px;
+}
+
+.toolbar select:focus,
+.cart-summary select:focus {
+    border-color: var(--gold);
+}
+

@@ -1,0 +1,179 @@
+/* 5. BUTTONS */
+.btn {
+    min-height: 41px;
+    padding: 0 16px;
+    border-radius: 7px;
+    font-weight: 700;
+    font-size: 12px;
+    border: 1px solid transparent;
+    transition: 0.18s ease;
+}
+
+.btn-primary {
+    background: var(--gold);
+    color: #49351B;
+    box-shadow: 0 2px 5px rgba(160, 112, 35, 0.10);
+}
+
+.btn-primary:hover {
+    background: #D3A747;
+    transform: translateY(-1px);
+}
+
+.btn-secondary {
+    background: #FFFFFF;
+    border-color: var(--line);
+    color: #695747;
+}
+
+.btn-secondary:hover {
+    background: var(--surface-soft);
+    border-color: #D8C9B8;
+}
+
+.text-button {
+    border: 0;
+    background: none;
+    color: var(--gold-dark);
+    font-size: 11px;
+    font-weight: 700;
+    padding: 4px;
+}
+
+.text-button:hover {
+    color: var(--brown);
+}
+
+.live-tag {
+    background: var(--green-soft);
+    color: var(--green);
+}
+
+/* 6. METRIC CARDS */
+.metrics {
+    display: grid;
+    grid-template-columns: 1.35fr 1fr 1fr 1fr;
+    gap: 14px;
+    margin-bottom: 18px;
+}
+
+.metric {
+    background: var(--white);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 18px;
+    min-height: 120px;
+    min-width: 0;
+    box-shadow: var(--shadow);
+}
+
+.metric-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 9px;
+}
+
+.metric span {
+    display: block;
+    color: #776C61;
+    font-size: 12px;
+    line-height: 1.4;
+}
+
+.metric-top > span:first-child {
+    font-weight: 500;
+}
+
+.metric strong {
+    display: block;
+    font-size: 26px;
+    font-weight: 750;
+    letter-spacing: -0.8px;
+    line-height: 1.25;
+    margin: 11px 0 6px;
+    overflow-wrap: anywhere;
+}
+
+.metric small {
+    color: #958A7F;
+    font-size: 11px;
+}
+
+.metric-icon {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    background: #F5EEDC;
+    color: #A18445;
+    display: grid;
+    place-items: center;
+    font-size: 16px;
+    flex: none;
+}
+
+.metric-unit {
+    display: inline !important;
+    font-size: 13px !important;
+    font-weight: 500;
+    letter-spacing: 0;
+    color: #8A7D70 !important;
+}
+
+.positive {
+    color: var(--green) !important;
+}
+
+.danger-number {
+    color: var(--red);
+}
+
+.compact {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    margin-bottom: 18px;
+}
+
+/* 7. PANELS */
+.panel {
+    background: var(--white);
+    border: 1px solid var(--line);
+    border-radius: 11px;
+    box-shadow: var(--shadow);
+    min-width: 0;
+}
+
+.panel-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 19px 20px 14px;
+}
+
+.panel-head h3,
+.cart-title h3,
+.report-panel h3 {
+    font-size: 15px;
+    font-weight: 750;
+    letter-spacing: -0.2px;
+    margin: 0 0 5px;
+    color: var(--ink);
+}
+
+.panel-head p,
+.cart-title p {
+    font-size: 11px;
+    color: #93877B;
+    margin: 0;
+    line-height: 1.5;
+}
+
+.tag {
+    font-size: 10px;
+    padding: 6px 9px;
+    border-radius: 6px;
+    background: #F4EBDD;
+    color: #80684E;
+    white-space: nowrap;
+}
+

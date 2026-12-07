@@ -1,0 +1,81 @@
+/* 12. TABLES */
+.table-panel {
+    overflow: hidden;
+}
+
+.table-scroll {
+    overflow: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    white-space: nowrap;
+}
+
+th {
+    text-align: left;
+    font-size: 10px;
+    letter-spacing: 0.55px;
+    color: #837463;
+    font-weight: 700;
+    padding: 13px 17px;
+    background: #FBF5ED;
+    border-bottom: 1px solid var(--line);
+}
+
+td {
+    padding: 14px 17px;
+    border-bottom: 1px solid #F2ECE5;
+    font-size: 12px;
+    color: #62584E;
+}
+
+tbody tr:last-child td {
+    border-bottom: 0;
+}
+
+td strong {
+    color: var(--ink);
+    font-size: 12px;
+}
+
+.right {
+    text-align: right;
+}
+
+.table-foot {
+    display: flex;
+    justify-content: space-between;
+    border-top: 1px solid var(--line);
+    padding: 12px 17px;
+    color: #94897D;
+    font-size: 11px;
+}
+
+.table-panel .empty,
+.empty {
+    color: #9A9085;
+    text-align: center;
+    padding: 28px;
+}
+
+/* 13. STATUS (teks berwarna, tanpa latar dan tanpa titik) */
+.status {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 650;
+}
+
+.status.ok {
+    color: #25A65B;
+}
+
+.status.low {
+    color: var(--amber);
+}
+
+.status.out {
+    color: var(--red);
+}
+

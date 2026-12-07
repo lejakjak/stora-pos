@@ -1,0 +1,245 @@
+/* 22. RESPONSIVE: TABLET */
+@media (max-width: 1200px) {
+    .sidebar {
+        width: 225px;
+    }
+
+    .main {
+        margin-left: 225px;
+    }
+
+    .page {
+        padding: 25px 20px;
+    }
+
+    .metrics {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .dashboard-grid,
+    .lower-dashboard {
+        grid-template-columns: minmax(0, 1fr) minmax(260px, 0.85fr);
+    }
+
+    .pos-layout {
+        grid-template-columns: minmax(0, 1fr) 320px;
+    }
+
+    .product-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* 23. RESPONSIVE: SMALL TABLET */
+@media (max-width: 900px) {
+    .sidebar {
+        width: 68px;
+        padding: 20px 8px;
+    }
+
+    .brand {
+        justify-content: center;
+        margin: 0 auto 35px;
+    }
+
+    .brand > span:last-child,
+    .nav-label {
+        display: none;
+    }
+
+    .nav-item {
+        justify-content: center;
+        padding: 0;
+        font-size: 0;
+    }
+
+    .nav-item .nav-icon {
+        font-size: 18px;
+    }
+
+    .nav-chip {
+        display: none;
+    }
+
+    .sidebar-bottom {
+        justify-content: center;
+    }
+
+    .sidebar-bottom > div:not(.store-avatar) {
+        display: none;
+    }
+
+    .main {
+        margin-left: 68px;
+    }
+
+    .dashboard-grid,
+    .lower-dashboard {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .pos-layout {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .cart-panel {
+        position: static;
+    }
+}
+
+/* 24. RESPONSIVE: MOBILE */
+@media (max-width: 620px) {
+    .topbar {
+        height: 58px;
+        padding: 0 13px;
+    }
+
+    .top-actions {
+        gap: 8px;
+    }
+
+    .date-label {
+        display: none;
+    }
+
+    .page {
+        padding: 21px 13px 35px;
+    }
+
+    .page-heading {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .page-heading h1 {
+        font-size: 24px;
+    }
+
+    .metrics,
+    .compact {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .metric {
+        padding: 14px;
+        min-height: 108px;
+    }
+
+    .metric strong {
+        font-size: 22px;
+    }
+
+    .metric span {
+        font-size: 11px;
+    }
+
+    .chart-wrap {
+        padding-left: 12px;
+        padding-right: 12px;
+        gap: 8px;
+    }
+
+    .chart {
+        gap: 5px;
+    }
+
+    .chart-legend {
+        padding-left: 13px;
+        padding-right: 13px;
+    }
+
+    .toolbar {
+        flex-direction: column;
+    }
+
+    .search-box {
+        max-width: none;
+        width: 100%;
+    }
+
+    .toolbar select {
+        width: 100%;
+    }
+
+    .product-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .full {
+        grid-column: auto;
+    }
+
+    .modal {
+        padding: 19px;
+    }
+
+    .report-row {
+        grid-template-columns: 75px minmax(0, 1fr);
+    }
+
+    .report-row > :last-child {
+        grid-column: 2;
+    }
+}
+
+/* 25. VERY SMALL MOBILE */
+@media (max-width: 380px) {
+    .sidebar {
+        width: 58px;
+    }
+
+    .main {
+        margin-left: 58px;
+    }
+
+    .metrics,
+    .compact {
+        grid-template-columns: 1fr;
+    }
+
+    .product-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .crumb {
+        gap: 6px;
+        font-size: 11px;
+    }
+}
+
+/* 26. PRINT */
+@media print {
+    body {
+        background: #FFFFFF;
+    }
+
+    .sidebar,
+    .topbar,
+    .btn {
+        display: none !important;
+    }
+
+    .main {
+        margin: 0;
+    }
+
+    .page {
+        display: none !important;
+    }
+
+    .page.active {
+        display: block !important;
+    }
+
+    .panel {
+        box-shadow: none;
+    }
+}
+
+

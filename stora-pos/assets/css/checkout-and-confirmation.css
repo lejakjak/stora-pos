@@ -1,0 +1,178 @@
+/* =========================================================
+   28. CHECKOUT FEEDBACK
+   ========================================================= */
+.cart-summary input.is-short {
+    border-color: var(--red);
+    background: var(--red-soft);
+}
+
+.pay-button:disabled {
+    opacity: 0.7;
+    cursor: progress;
+}
+
+.receipt-modal {
+    width: min(400px, 100%);
+    text-align: center;
+}
+
+.receipt-check {
+    width: 56px;
+    height: 56px;
+    margin: 4px auto 16px;
+    border-radius: 50%;
+    background: var(--green-soft);
+    display: grid;
+    place-items: center;
+}
+
+.receipt-check svg {
+    width: 26px;
+    height: 26px;
+    fill: none;
+    stroke: var(--green);
+    stroke-width: 2.6;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    stroke-dasharray: 26;
+    stroke-dashoffset: 26;
+}
+
+.modal-backdrop.open .receipt-check svg {
+    animation: receipt-draw 0.4s 0.1s ease-out forwards;
+}
+
+@keyframes receipt-draw {
+    to {
+        stroke-dashoffset: 0;
+    }
+}
+
+.receipt-modal h2 {
+    margin: 0 0 6px;
+    font-size: 21px;
+    font-weight: 750;
+}
+
+.receipt-sub {
+    margin: 0 0 20px;
+    font-size: 12px;
+}
+
+.receipt-list {
+    margin: 0;
+    text-align: left;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    background: var(--surface-soft);
+}
+
+.receipt-list > div {
+    display: flex;
+    justify-content: space-between;
+    gap: 14px;
+    padding: 11px 14px;
+    font-size: 12px;
+}
+
+.receipt-list > div + div {
+    border-top: 1px solid var(--line);
+}
+
+.receipt-list dt {
+    color: var(--muted);
+}
+
+.receipt-list dd {
+    margin: 0;
+    font-weight: 650;
+    text-align: right;
+    word-break: break-all;
+}
+
+.receipt-change dd {
+    color: var(--green);
+}
+
+.receipt-modal .modal-actions {
+    justify-content: stretch;
+}
+
+.receipt-modal .modal-actions .btn {
+    width: 100%;
+    min-height: 44px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .modal-backdrop.open .receipt-check svg {
+        animation: none;
+        stroke-dashoffset: 0;
+    }
+}
+
+
+/* =========================================================
+   29. CONFIRM DIALOG
+   ========================================================= */
+.confirm-modal {
+    width: min(400px, 100%);
+    text-align: center;
+}
+
+.confirm-icon {
+    width: 56px;
+    height: 56px;
+    margin: 4px auto 16px;
+    border-radius: 50%;
+    background: var(--red-soft);
+    display: grid;
+    place-items: center;
+}
+
+.confirm-icon svg {
+    width: 26px;
+    height: 26px;
+    fill: none;
+    stroke: var(--red);
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.confirm-modal h2 {
+    margin: 0 0 8px;
+    font-size: 21px;
+    font-weight: 750;
+}
+
+.confirm-modal p {
+    margin: 0;
+    font-size: 12px;
+    line-height: 1.6;
+    word-break: break-word;
+}
+
+.confirm-modal .modal-actions {
+    justify-content: stretch;
+}
+
+.confirm-modal .modal-actions .btn {
+    flex: 1;
+    min-height: 44px;
+}
+
+.btn-danger {
+    border: 1px solid var(--red);
+    border-radius: 7px;
+    background: var(--red);
+    color: #FFFFFF;
+    font-weight: 650;
+    padding: 0 16px;
+}
+
+.btn-danger:hover {
+    background: #A9523F;
+    border-color: #A9523F;
+}
+
+

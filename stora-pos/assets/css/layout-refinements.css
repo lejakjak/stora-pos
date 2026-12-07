@@ -1,0 +1,113 @@
+/* ===== STORA SHARED HERO BACKGROUND ===== */
+.page-heading {
+    position: relative;
+    min-height: 160px;
+    padding: 28px 32px;
+    margin-bottom: 26px;
+    border-radius: 16px;
+    overflow: hidden;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(35, 28, 22, 0.88),
+            rgba(35, 28, 22, 0.45)
+        ),
+        url("../images/stora-hero.png") center/cover no-repeat;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.page-heading h1,
+.page-heading p,
+.page-heading .eyebrow {
+    color: #fff;
+}
+
+.page-heading .muted {
+    color: rgba(255, 255, 255, 0.8);
+}
+
+/* Shared brand lockup on each retail hero image. */
+.page-heading > div {
+    position: relative;
+    z-index: 2;
+    max-width: 40%;
+}
+
+.page-heading > .btn {
+    position: relative;
+    z-index: 2;
+}
+
+.hero-brand-logo {
+    position: absolute;
+    z-index: 1;
+    top: 50%;
+    left: 50%;
+    width: clamp(300px, 38vw, 480px);
+    max-width: calc(100% - 48px);
+    height: auto;
+    max-height: 118px;
+    object-fit: contain;
+    transform: translate(-35.5%, -50%);
+    pointer-events: none;
+}
+
+/* RESPONSIVE PAGE HEADING */
+@media (max-width: 620px) {
+    .page-heading {
+        min-height: 270px;
+        padding: 22px 18px;
+        border-radius: 12px;
+    }
+
+    .page-heading h1 {
+        font-size: 22px;
+    }
+
+    .page-heading > div {
+        max-width: 100%;
+    }
+
+    .page-heading > .btn {
+        align-self: flex-start;
+    }
+
+    .hero-brand-logo {
+        top: auto;
+        bottom: 18px;
+        width: min(66vw, 280px);
+        max-width: calc(100% - 36px);
+        max-height: 72px;
+        transform: translateX(-35.5%);
+    }
+}
+
+/* FIX FINAL: WARNA DAN BENTUK IKON SIDEBAR */
+
+.sidebar nav .nav-item svg.nav-icon {
+    color: #eee5da !important;
+    fill: none !important;
+    stroke: #eee5da !important;
+    stroke-width: 1.8 !important;
+}
+
+.sidebar nav .nav-item svg.nav-icon * {
+    fill: none !important;
+    stroke: currentColor !important;
+}
+
+.sidebar nav .nav-item.active svg.nav-icon {
+    color: #49351f !important;
+    stroke: #49351f !important;
+}
+
+.sidebar nav .nav-item:hover:not(.active) svg.nav-icon {
+    color: #efb94e !important;
+    stroke: #efb94e !important;
+}
+
+

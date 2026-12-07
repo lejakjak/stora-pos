@@ -1,0 +1,109 @@
+/* =========================================================
+   30. DASHBOARD METRIC ICONS, STATUS TEXT, ROW ACTIONS
+   ========================================================= */
+
+/* ".metric span" (display:block) sebelumnya menimpa display:grid
+   pada ikon sehingga glyph tidak terpusat. */
+.metric .metric-icon {
+    display: grid;
+    place-items: center;
+    width: 38px;
+    height: 38px;
+    font-size: 0;
+}
+
+.metric-icon svg {
+    width: 20px;
+    height: 20px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+/* Tombol Edit & Hapus berupa ikon */
+.row-actions {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 4px;
+}
+
+.row-action {
+    width: 32px;
+    height: 32px;
+    display: grid;
+    place-items: center;
+    border: 0;
+    border-radius: 7px;
+    background: transparent;
+    color: var(--gold-dark);
+    transition: background 0.15s, color 0.15s;
+}
+
+.row-action.danger {
+    color: var(--red);
+}
+
+.row-action svg {
+    width: 17px;
+    height: 17px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.row-action:hover {
+    background: var(--gold-soft);
+    color: var(--gold-dark);
+}
+
+.row-action.danger:hover {
+    background: var(--red-soft);
+    color: var(--red);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .row-action {
+        transition: none;
+    }
+}
+
+
+/* =========================================================
+   31. QUICK CASH BUTTONS (POS)
+   ========================================================= */
+.cart-summary .quick-cash {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 6px;
+    margin: -4px 0 13px;
+}
+
+.quick-cash-btn {
+    min-height: 32px;
+    padding: 0 6px;
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    background: var(--surface-soft);
+    color: var(--brown);
+    font-size: 11px;
+    font-weight: 650;
+    white-space: nowrap;
+    transition: background 0.15s, border-color 0.15s, color 0.15s;
+}
+
+.quick-cash-btn:hover,
+.quick-cash-btn.active {
+    background: var(--gold-soft);
+    border-color: var(--gold);
+    color: var(--gold-dark);
+}
+
+.quick-cash-btn:active {
+    transform: translateY(1px);
+}
+

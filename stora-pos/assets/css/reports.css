@@ -1,0 +1,37 @@
+/* 18. REPORTS */
+.report-panel {
+    padding: 21px;
+}
+
+.report-panel h3 {
+    margin-bottom: 6px;
+}
+
+.report-content {
+    margin-top: 22px;
+    display: grid;
+    gap: 12px;
+}
+
+.report-row {
+    display: grid;
+    grid-template-columns: 110px minmax(0, 1fr) 120px;
+    align-items: center;
+    gap: 12px;
+    font-size: 12px;
+}
+
+.report-track {
+    height: 9px;
+    background: #F0EAE3;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.report-track span {
+    display: block;
+    height: 100%;
+    background: var(--gold);
+    border-radius: 10px;
+}
+

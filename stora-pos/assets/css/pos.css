@@ -1,0 +1,373 @@
+/* =========================================================
+   STORA POS — PRODUCT CATALOG LAYOUT
+   Warm White / Brown / Gold
+   ========================================================= */
+
+/* POS main layout */
+#page-pos .pos-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 360px;
+    gap: 20px;
+    align-items: start;
+}
+
+/* Product area */
+#page-pos .pos-products {
+    min-width: 0;
+}
+
+/* Search and register status */
+#page-pos .pos-toolbar {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 17px;
+}
+
+#page-pos .pos-search {
+    flex: 1;
+    max-width: none;
+    min-width: 0;
+    height: 48px;
+    margin: 0;
+}
+
+#page-pos .pos-register-status {
+    min-height: 44px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 0 13px;
+    border: 1px solid var(--line);
+    background: #FFFFFF;
+    border-radius: 8px;
+    color: #776B60;
+    font-size: 11px;
+    white-space: nowrap;
+}
+
+#page-pos .register-dot {
+    width: 8px;
+    height: 8px;
+    background: #66836A;
+    border-radius: 50%;
+}
+
+/* Category navigation */
+#page-pos .pos-category-list {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    overflow-x: auto;
+    padding: 2px 0 15px;
+    scrollbar-width: thin;
+}
+
+#page-pos .pos-category {
+    min-height: 36px;
+    flex: none;
+    padding: 0 15px;
+    border: 1px solid var(--line);
+    border-radius: 30px;
+    background: #FFFFFF;
+    color: #776B60;
+    font-size: 11px;
+    font-weight: 600;
+    transition: 0.18s ease;
+}
+
+#page-pos .pos-category:hover {
+    border-color: var(--gold);
+    color: var(--gold-dark);
+}
+
+#page-pos .pos-category.active {
+    background: var(--gold);
+    border-color: var(--gold);
+    color: #49351B;
+}
+
+/* Catalog heading */
+#page-pos .pos-catalog-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin: 7px 0 13px;
+}
+
+#page-pos .pos-catalog-heading h3 {
+    margin: 0 0 4px;
+    font-size: 15px;
+    font-weight: 750;
+    color: var(--ink);
+}
+
+#page-pos .pos-catalog-heading p {
+    margin: 0;
+    color: var(--muted);
+    font-size: 11px;
+}
+
+#page-pos #posProductCount {
+    color: var(--muted);
+    font-size: 11px;
+    white-space: nowrap;
+}
+
+/* Product grid */
+#page-pos .product-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 13px;
+    align-items: stretch;
+}
+
+/* Product card */
+#page-pos .pos-product {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+    min-width: 0;
+    min-height: 0;
+    padding: 10px;
+    border: 1px solid var(--line);
+    border-radius: 11px;
+    background: #FFFFFF;
+    text-align: left;
+    transition: transform 0.18s ease,
+                box-shadow 0.18s ease,
+                border-color 0.18s ease;
+}
+
+#page-pos .pos-product:hover {
+    transform: translateY(-3px);
+    border-color: var(--gold);
+    box-shadow: 0 7px 20px rgba(80, 57, 31, 0.09);
+}
+
+/* Large product image */
+#page-pos .pos-product-image {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 5 / 4;
+    overflow: hidden;
+    border-radius: 8px;
+    background: #F5F0E8;
+    margin-bottom: 11px;
+}
+
+#page-pos .pos-product-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.25s ease;
+}
+
+#page-pos .pos-product:hover .pos-product-image img {
+    transform: scale(1.045);
+}
+
+/* Image placeholder when no photo exists */
+#page-pos .pos-product-placeholder {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #A17B45;
+    font-size: 35px;
+    font-weight: 800;
+    background: linear-gradient(
+        145deg,
+        #F8F1E3,
+        #EEE3D0
+    );
+}
+
+/* Stock badge on image */
+#page-pos .pos-stock-badge {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    padding: 5px 8px;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.94);
+    color: #66836A;
+    font-size: 9px;
+    font-weight: 700;
+    box-shadow: 0 2px 7px rgba(0, 0, 0, 0.08);
+}
+
+#page-pos .pos-stock-badge.low {
+    background: #FBF0DC;
+    color: #B98535;
+}
+
+#page-pos .pos-stock-badge.out {
+    background: #F8EAE6;
+    color: #BC6255;
+}
+
+/* Product information */
+#page-pos .pos-product strong {
+    display: -webkit-box;
+    overflow: hidden;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    line-clamp: 2;
+    min-height: 36px;
+    margin: 0;
+    color: var(--ink);
+    font-size: 12px;
+    font-weight: 750;
+    line-height: 1.5;
+}
+
+#page-pos .pos-product small {
+    display: block;
+    margin: 5px 0 9px;
+    color: var(--muted);
+    font-size: 10px;
+    line-height: 1.4;
+}
+
+#page-pos .pos-product b {
+    display: block;
+    margin-top: auto;
+    color: var(--gold-dark);
+    font-size: 13px;
+    font-weight: 800;
+}
+
+/* Loading and empty catalog */
+#page-pos .pos-loading,
+#page-pos .pos-empty {
+    grid-column: 1 / -1;
+    padding: 35px 15px;
+    border: 1px dashed var(--line);
+    border-radius: 10px;
+    color: var(--muted);
+    background: #FFFFFF;
+    text-align: center;
+    font-size: 12px;
+}
+
+/* Checkout panel */
+#page-pos .cart-panel {
+    position: sticky;
+    top: 16px;
+    border: 1px solid var(--line);
+    border-radius: 11px;
+    background: #FFFFFF;
+    overflow: hidden;
+    min-width: 0;
+}
+
+#page-pos .cart-title {
+    padding: 18px;
+    background: #FFFDFB;
+}
+
+#page-pos .cart-title h3 {
+    margin: 5px 0;
+    font-size: 17px;
+    font-weight: 750;
+}
+
+#page-pos .cart-items {
+    max-height: 350px;
+    overflow-y: auto;
+}
+
+/* Checkout total */
+#page-pos .cart-summary {
+    background: #FFFFFF;
+}
+
+#page-pos .grand-total {
+    padding-top: 14px;
+    margin-top: 5px;
+}
+
+#page-pos .grand-total strong {
+    font-size: 23px;
+    color: var(--gold-dark) !important;
+}
+
+#page-pos .pay-button {
+    min-height: 47px;
+    font-size: 13px;
+}
+
+/* Medium desktop */
+@media (max-width: 1350px) {
+    #page-pos .pos-layout {
+        grid-template-columns: minmax(0, 1fr) 320px;
+        gap: 14px;
+    }
+
+    #page-pos .product-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 11px;
+    }
+
+    #page-pos .pos-register-status {
+        display: none;
+    }
+}
+
+/* Tablet */
+@media (max-width: 1000px) {
+    #page-pos .pos-layout {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    #page-pos .cart-panel {
+        position: static;
+    }
+
+    #page-pos .product-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+/* Mobile */
+@media (max-width: 620px) {
+    #page-pos .pos-toolbar {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    #page-pos .pos-search {
+        width: 100%;
+    }
+
+    #page-pos .product-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 9px;
+    }
+
+    #page-pos .pos-product {
+        padding: 8px;
+    }
+
+    #page-pos .pos-product-image {
+        aspect-ratio: 1 / 1;
+    }
+
+    #page-pos .pos-product strong {
+        font-size: 11px;
+    }
+
+    #page-pos .pos-product b {
+        font-size: 12px;
+    }
+
+    #page-pos .pos-catalog-heading h3 {
+        font-size: 14px;
+    }
+}
+

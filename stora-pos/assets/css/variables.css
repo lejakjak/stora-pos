@@ -1,0 +1,36 @@
+/* =========================================================
+   STORA — RETAIL MANAGEMENT
+   Design System: Warm White / Brown / Gold
+   ========================================================= */
+
+/* 1. DESIGN TOKENS */
+:root {
+    --bg: #F8F7F4;
+    --white: #FFFFFF;
+    --surface: #FFFFFF;
+    --surface-soft: #FCFAF7;
+    --ink: #302820;
+    --muted: #82776E;
+    --line: #EAE3DA;
+
+    --brown: #49372E;
+    --brown-dark: #302A24;
+    --brown-soft: #F1E9E0;
+
+    --gold: #DDB45D;
+    --gold-dark: #A9792E;
+    --gold-soft: #FBF1DE;
+
+    --green: #66836A;
+    --green-soft: #E9F2E8;
+
+    --amber: #B98535;
+    --amber-soft: #FBF0DC;
+
+    --red: #BC6255;
+    --red-soft: #F8EAE6;
+
+    --shadow: 0 3px 14px rgba(57, 43, 32, 0.045);
+    --radius: 10px;
+}
+

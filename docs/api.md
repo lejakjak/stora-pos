@@ -1,6 +1,6 @@
 # Kontrak API stora
 
-Panggil `api.php?action=<action>` dengan method sesuai tabel. Request tulis memakai JSON, kecuali upload yang memakai `multipart/form-data`. Respons API memakai JSON, kecuali preflight `OPTIONS` yang merespons HTTP 200 dengan body kosong. Nilai desimal dari kolom database dapat tampil sebagai string sesuai hasil PDO.
+Panggil `api.php?action=<action>` relatif terhadap URL aplikasi, misalnya `http://localhost/stora/api.php?action=dashboard`, dengan method sesuai tabel. Request tulis memakai JSON, kecuali upload yang memakai `multipart/form-data`. Respons API memakai JSON, kecuali preflight `OPTIONS` yang merespons HTTP 200 dengan body kosong. Nilai desimal dari kolom database dapat tampil sebagai string sesuai hasil PDO.
 
 | Action | Method | Input | Respons sukses | Controller |
 | --- | --- | --- | --- | --- |

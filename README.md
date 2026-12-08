@@ -26,13 +26,13 @@ Pastikan ekstensi PHP berikut aktif:
 
 ## 3. Instalasi
 
-1. Taruh folder aplikasi `stora-pos` di dalam `C:\xampp\htdocs\`, langsung atau di dalam folder repositori.
+1. Taruh folder repositori di `C:\xampp\htdocs\stora\`. File `index.php` dan `api.php` berada langsung di root repositori.
 2. Buka XAMPP Control Panel.
 3. Jalankan Apache dan MySQL.
 4. Buka `http://localhost/phpmyadmin`.
 5. Untuk instalasi baru, impor `database.sql` di phpMyAdmin. File ini sudah membuat database `stora_pos` dan mengisi data awal. Untuk instalasi yang sudah punya data, gunakan database existing.
 6. Sesuaikan koneksi di `config.php` jika diperlukan.
-7. Buka aplikasi lewat Apache. Jika folder langsung di `htdocs`, gunakan `http://localhost/stora-pos/`. Jika repositori ada di `htdocs\storan`, gunakan `http://localhost/storan/stora-pos/`.
+7. Buka `http://localhost/stora/`. Jika nama folder repositori masih `storan`, buka `http://localhost/storan/` hingga folder diganti nama.
 
 Browser memuat ES Modules langsung dari Apache. Node.js hanya dipakai untuk pemeriksaan sintaks saat pengembangan.
 
@@ -58,7 +58,8 @@ Nama database aplikasi adalah `stora_pos`. Gunakan pengaturan koneksi dari insta
 ## 6. Struktur Folder
 
 ```text
-stora-pos/
+stora/
+├── .gitignore
 ├── assets/
 │   ├── css/          # main.css dan stylesheet modular
 │   ├── js/           # app.js, core, komponen, dan modul halaman

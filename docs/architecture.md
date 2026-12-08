@@ -1,6 +1,6 @@
 # Arsitektur stora
 
-`index.php` merangkai tujuh halaman PHP dan komponen bersama dengan `require` serta path tetap berbasis `__DIR__`. `api.php` menangani request JSON dan multipart pada URL yang sama seperti versi sebelumnya.
+`index.php` dan `api.php` berada di root repositori. `index.php` merangkai tujuh halaman PHP dan komponen bersama dengan `require` serta path tetap berbasis `__DIR__`. `api.php` menangani request JSON dan multipart pada path relatif terhadap URL aplikasi.
 
 | Lokasi | Tanggung jawab |
 | --- | --- |
